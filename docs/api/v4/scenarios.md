@@ -144,7 +144,7 @@ Authorization: Bearer YOUR_TOKEN
 
 Creates a copy of a scenario you can read, given as `source`. The copy takes the source's sliders, curves and orders, but not its metadata. It is calculated with the source's version and area, so `version` must be the source's and `area_code` cannot be given. Unless you give `private`, the copy is as private as its source.
 
-If you give an `end_year` other than the source's, the new scenario is [interpolated](../interpolation.md#how-the-interpolation-works) to that year from the source. To interpolate, the source must be public, or you must be its collaborator or owner.
+If you give an `end_year` other than the source's, the new scenario is [interpolated](../interpolation.md#how-the-interpolation-works) to that year from the source. To interpolate, the source must be public, or you must be its collaborator or owner. The interpolation runs from the area's start year to the source's end year. For the time being, interpolating between two scenarios, or for several years at once, is only possible with API v3's [scenario interpolation](../interpolation.md).
 
 <ApiEndpoint data={endpointData.create} />
 

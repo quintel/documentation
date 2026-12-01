@@ -21,7 +21,7 @@ Stable version endpoints follow a specific URL pattern:
 ```
 Where `{version_tag}` is in the format **`YYYY_##`**.
 
-For example, for **[#2025-01](docs/main/user_manual/model-versions.md#CurrentVersions)**, the endpoint would be:
+For example, for **[#2025-01](docs/main/user_manual/model-versions.md#current-versions)**, the endpoint would be:
 
 ```plaintext
 2025-01.engine.energytransitionmodel.com/api/v3
