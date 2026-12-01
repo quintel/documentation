@@ -101,7 +101,7 @@ A scenario can be created in three ways: as a blank scenario for an area and end
 
 ### Create a blank scenario
 
-Creates a scenario where all sliders are at their default position, for the given `area_code` and `end_year`. Once it exists, you can [set its sliders](#set-sliders-in-a-scenario).
+Creates a scenario where all sliders are at their default position, for the given `area_code` and `end_year`. API v3 [lists the available areas](../areas.md#get-all-areas). Once it exists, you can [set its sliders](#set-sliders-in-a-scenario).
 
 <ApiEndpoint data={endpointData.create} />
 
