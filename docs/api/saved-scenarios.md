@@ -511,8 +511,6 @@ When validation fails, you'll receive a `422 Unprocessable Entity` response with
 * `user_email` - Invalid email format or missing when user_id not provided
 * `user_id` - Missing when user_email not provided
 
-For managing users on regular scenarios (not saved scenarios), see [Scenario Users](/api/users).
-
 ## Update the underlying scenario
 
 As described in [**scenarios vs. saved scenarios**](#scenarios-vs-saved-scenarios), a *saved* scenario is just a way to keep track of a scenario. It allows you to show it in your list of saved scenarios in the ETM web application. You cannot directly change the underlying scenario through the saved scenario.
