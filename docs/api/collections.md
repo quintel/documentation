@@ -8,6 +8,10 @@ import UpcomingFeature from '@site/src/components/UpcomingFeature';
 
 <UpcomingFeature release="2023.01" />
 
+:::warning Deprecated
+These endpoints are deprecated and stop working on 1 March 2027. Use the [Collections](v4/collections.md) endpoints of API v4 instead.
+:::
+
 The ETM's [Collections](https://my.energytransitionmodel.com/collections) feature shows a collection by its ID. Use this API to create persisted collections, so that they appear in your list and can be opened in the viewer.
 
 Instead of a collection, the viewer can also show a comparison of a selection of [saved scenarios](saved-scenarios.md). With this endpoint you may also create such a persisted collection.

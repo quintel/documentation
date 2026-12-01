@@ -8,6 +8,10 @@ import UpcomingFeature from '@site/src/components/UpcomingFeature';
 
 <UpcomingFeature release="2023.01" />
 
+:::warning Deprecated
+These endpoints are deprecated and stop working on 1 March 2027. Use the [Scenarios](v4/scenarios.md) and [Users](v4/users.md) endpoints of API v4 instead.
+:::
+
 Those using [the ETM web application](https://energytransitionmodel.com/) can save scenarios to their account. These scenarios appear in [their saved scenario list](https://energytransitionmodel.com/saved_scenarios). Scenarios in this list are called **saved scenarios**.
 
 The ETM provides an API for creating, updating, and removing scenarios from your list of saved scenarios.

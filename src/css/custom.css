@@ -606,10 +606,9 @@ article p code {
   border-color: #e8eeff;
 }
 
-/* Add "deprecated" tag to sidebar item. */
-/* Commented out for now as no sidebar item is deprecated. */
-/*
-.menu a[href="/api/users"]:after {
+/* Add "deprecated" tag to sidebar items. */
+.menu a[href="/api/saved-scenarios"]:after,
+.menu a[href="/api/collections"]:after {
   -webkit-font-smoothing: initial;
   border-radius: 4px;
   border: 1px solid #bac0d4;
@@ -624,10 +623,11 @@ article p code {
   text-transform: uppercase;
 }
 
-.menu a.menu__link--active[href="/api/users"]:after {
+.menu a.menu__link--active[href="/api/saved-scenarios"]:after,
+.menu a.menu__link--active[href="/api/collections"]:after {
   color: #e8eeff;
   border-color: #e8eeff;
-} */
+}
 
 /* Images with an border, useful for small screenshots. */
 
