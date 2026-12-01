@@ -285,6 +285,12 @@ module.exports = {
             "api/v4/users",
           ],
         },
+        {
+          type: "category",
+          label: "Other Endpoints",
+          collapsed: true,
+          items: ["api/v4/collections"],
+        },
       ],
     },
   ],
