@@ -17,6 +17,10 @@ Latest and every stable version share one endpoint, and beta has its own. Both a
 
 The API v3 pages call a scenario a *saved scenario*, and use *scenario* for the state an engine calculates. API v4 shows the ID of that state as a scenario's `scenario_id`. It changes every time the scenario is saved; the scenario's own `id` does not.
 
+<div class="bordered-image">
+  <img src="/img/docs/api/scenario-calculation-relation.png" alt="A scenario in MyETM points to its current calculation in the engine through its scenario_id. Earlier calculations are kept as snapshots." width="460" height="210" />
+</div>
+
 ## How a scenario's ID reaches its engine
 
 Every scenario belongs to one version, and every version has its own engine. You address a scenario by its ID alone:
