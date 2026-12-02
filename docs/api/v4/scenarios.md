@@ -416,7 +416,7 @@ Authorization: Bearer YOUR_TOKEN
 
 ## Save a scenario
 
-Keeps the scenario's current calculation as a snapshot in its [history](../../main/user_manual/managing-scenarios/scenario-history.md), and carries on with a copy of it. The scenario keeps its `id`, and its `scenario_id` becomes the copy's. A scenario keeps up to 100 snapshots: saving beyond that drops the oldest.
+Keeps the scenario's current calculation as a snapshot in its [history](../../main/user_manual/managing-scenarios/scenario-history.md), and carries on with a copy of it. The copy keeps the calculation's metadata. The scenario keeps its `id`, and its `scenario_id` becomes the copy's. A scenario keeps up to 100 snapshots: saving beyond that drops the oldest.
 
 <ApiEndpoint data={endpointData.snapshot} />
 
@@ -439,9 +439,32 @@ Authorization: Bearer YOUR_TOKEN
 }
 ```
 
+## List a scenario's snapshots
+
+Lists the snapshots in a scenario's history by their `scenario_id`, oldest first. The current calculation is not among them. Anyone who can read the scenario can list its snapshots. For the details of a snapshot, such as its description and who last changed it, see [its version tag](version-tags.md#get-the-version-tag-of-a-snapshot).
+
+<ApiEndpoint data={endpointData.snapshots} />
+
+```http title="Example request"
+GET /api/v4/saved_scenarios/123/snapshots HTTP/2
+Host: my.energytransitionmodel.com
+Accept: application/json
+Authorization: Bearer YOUR_TOKEN
+```
+
+```json title="Example response"
+{
+  "data": [
+    { "scenario_id": 98764 },
+    { "scenario_id": 98765 }
+  ],
+  "meta": {}
+}
+```
+
 ## Discard and restore a scenario
 
-Discarding moves a scenario to the [trash](../../main/user_manual/managing-scenarios/my-scenarios-menu.md#trash), which leaves it out of your list. It can be restored for 60 days, after which it is deleted for good. While it is in the trash, its engine endpoints, saving it and adding users to it answer `409 Conflict` with `scenario_discarded`.
+Discarding moves a scenario to the [trash](../../main/user_manual/managing-scenarios/my-scenarios-menu.md#trash), which leaves it out of your list. It can be restored for 60 days, after which it is deleted for good. While it is in the trash, its engine endpoints, saving it, listing its snapshots and adding users to it answer `409 Conflict` with `scenario_discarded`.
 
 <ApiEndpoint data={endpointData.discard} />
 

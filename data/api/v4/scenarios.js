@@ -81,6 +81,12 @@ export default {
     ],
     token: { scopes: ["scenarios:write"] },
   },
+  snapshots: {
+    endpoint: "/api/v4/saved_scenarios/{id}/snapshots",
+    method: "GET",
+    path_parameters: [idParam],
+    token: { scopes: ["scenarios:read"], type: "optional" },
+  },
   snapshot: {
     endpoint: "/api/v4/saved_scenarios/{id}/snapshots",
     method: "POST",
