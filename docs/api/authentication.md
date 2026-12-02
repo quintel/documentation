@@ -53,13 +53,6 @@ Accept: application/json
 Authorization: Bearer etm_xcNxTaX8KLr5LkGs93sRWnGfhyAUDPWPqKVGe1RL73GJUnfQ
 ```
 
-API v3 takes the same header:
-
-```sh
-curl https://engine.energytransitionmodel.com/api/v3/scenarios \
-  -H "Authorization: Bearer etm_xcNxTaX8KLr5LkGs93sRWnGfhyAUDPWPqKVGe1RL73GJUnfQ"
-```
-
 #### Tokens are environment-specific
 
 - <LatestBadge /> tokens can be used on latest and on every stable version.
@@ -109,7 +102,7 @@ Authorization: Bearer etm_xcNxTaX8KLr5LkGs93sRWnGfhyAUDPWPqKVGe1RL73GJUnfQ
 
 ## Get information about the current user
 
-If you're writing a script which uses the API, you may want to know the unique identifier for the user who owns the token. You can get this information by calling MyETM with the token. It needs the `openid` scope, which every personal access token carries.
+If you're writing a script which uses the API, you may want to know the unique identifier for the user who owns the token. You can get this information by calling MyETM with the token.
 
 <ApiEndpoint data={endpointData.userinfo} />
 

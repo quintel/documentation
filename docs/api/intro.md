@@ -8,12 +8,12 @@ import { BetaBadge, StableBadge, LatestBadge } from '@site/src/components/EnvBad
 
 ## Versioning
 
-The ETM API has two versions, v3 and v4. Within a version we seek not to change the public API in a way that would break clients, but it's nonetheless constantly in development.
+The ETM API's latest version is v4, superseding v3. The API is constantly evolving, but we aim to avoid breaking changes to the public API within a version.
 
 * **[API v4](v4/overview.md)** is served by MyETM, with one endpoint for latest and every stable version. Its paths are prefixed with `/api/v4`.
 * **[API v3](v3/overview.md)** is served by the engine that calculates each scenario, with its own endpoint for latest and for each stable version. Its paths are prefixed with `/api/v3`.
 
-API v4 aims to replace API v3, so start new work with v4. API v3 keeps working alongside it for now.
+API v4 replaces API v3, so start new work with v4. API v3 keeps working alongside it for now.
 
 ## Environments
 
@@ -50,7 +50,7 @@ The ETM is available in three environments: latest, stable versions, and beta. Y
 
 This is the standard version of the ETM. Features are generally complete, well-tested, and ready to be used by the general public. We aim for latest to be available 24-hours a day and 365-days a year, except during occasional, short periods while we perform updates.
 
-We keep [owned scenarios](scenarios.md#authentication) created on latest for as long as they are in use. Scenarios left unused for a long time may eventually be removed. We also reserve the right to retire scenarios whose dataset is being retired.
+We keep [owned scenarios](v4/scenarios.md#authentication) created on latest for as long as they are in use. Scenarios left unused for a long time may eventually be removed. We also reserve the right to retire scenarios whose dataset is being retired.
 
 #### **Stable Versions**
 

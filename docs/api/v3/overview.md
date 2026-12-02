@@ -4,7 +4,7 @@ sidebar_label: Overview
 ---
 
 :::warning
-API v4 aims to replace API v3. If you are starting something new, begin with [API v4](../v4/overview.md).
+API v4 replaces API v3. If you are starting something new, begin with [API v4](../v4/overview.md).
 :::
 
 API v3 is served by the engine that calculates each scenario. Its paths are prefixed with `/api/v3`.

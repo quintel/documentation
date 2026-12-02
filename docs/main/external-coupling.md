@@ -5,7 +5,7 @@ title: Coupling external models
 Complementary external models can be coupled to the ETM, with the aim to generate insights that might not be achieved with each model on its own. For example, the ETM has no explicit geographical allocation of technical components. The ETM could therefore be coupled to a model that is strongly geographically oriented, in order to evaluate the spatial effects of the system interactions from the ETM.
 
 ## Coupling external inputs
-One way to couple an external model is to implement specific outcomes from the model in the ETM. This can be done by using dedicated external coupling inputs, that bypass the sliders presented in the ETM front-end. These external coupling inputs can be set by through the [API](/api/scenarios#scenario-couplings).
+One way to couple an external model is to implement specific outcomes from the model in the ETM. This can be done by using dedicated external coupling inputs, that bypass the sliders presented in the ETM front-end. These external coupling inputs can be set by through the [API](/api/scenarios#scenario-coupling).
 
 Standard ETM inputs may have a `disabled_by_couplings` attribute. For example, the inputs in the [Paper](https://energytransitionmodel.com/scenario/demand/industry/paper) industry have `[external_model_industry, industry_other_paper]` assigned to this attribute.
 
