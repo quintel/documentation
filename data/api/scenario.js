@@ -31,13 +31,13 @@ export default {
   create: {
     endpoint: "/api/v3/scenarios",
     method: "POST",
-    token: { scopes: ["scenarios:read"], type: "optional" },
+    token: { scopes: ["scenarios:write"], type: "optional" },
   },
   update: {
     endpoint: "/api/v3/scenarios/{id}",
     method: "PUT",
     path_parameters: [scenarioIdParam],
-    token: { scopes: ["scenarios:read"], type: "optional-owned" },
+    token: { scopes: ["scenarios:write"], type: "optional-owned" },
   },
   destroy: {
     endpoint: "/api/v3/scenarios/{id}",

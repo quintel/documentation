@@ -8,6 +8,10 @@ import UpcomingFeature from '@site/src/components/UpcomingFeature';
 
 <UpcomingFeature release="2023.01" />
 
+:::warning Deprecated
+These endpoints are deprecated and stop working on 1 March 2027. Use the [Scenarios](v4/scenarios.md) and [Users](v4/users.md) endpoints of API v4 instead.
+:::
+
 Those using [the ETM web application](https://energytransitionmodel.com/) can save scenarios to their account. These scenarios appear in [their saved scenario list](https://energytransitionmodel.com/saved_scenarios). Scenarios in this list are called **saved scenarios**.
 
 The ETM provides an API for creating, updating, and removing scenarios from your list of saved scenarios.
@@ -109,7 +113,7 @@ Authorization: Bearer YOUR_TOKEN
 
 ## Listing your saved scenarios
 
-You can get a list of all saved scenarios which belong to you. [The list is paginated](intro.md#pagination).
+You can get a list of all saved scenarios which belong to you. [The list is paginated](v3/overview.md#pagination).
 
 <ApiEndpoint data={endpointData.index} />
 
@@ -510,8 +514,6 @@ When validation fails, you'll receive a `422 Unprocessable Entity` response with
 * `ownership` - Cannot remove or change the last owner
 * `user_email` - Invalid email format or missing when user_id not provided
 * `user_id` - Missing when user_email not provided
-
-For managing users on regular scenarios (not saved scenarios), see [Scenario Users](/api/users).
 
 ## Update the underlying scenario
 
