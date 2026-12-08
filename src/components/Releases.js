@@ -237,7 +237,7 @@ export default function Releases({ children, dataSource = 'releases' }) {
                         type="button"
                         onClick={() => handleContentsClick(update.originalIndex)}
                       >
-                        {!update.version ? (
+                        {dataSource === 'api-changelog' || !update.version ? (
                           // API changelog entries: show tag as badge
                           <>
                             <span className={styles.tocLinkText}>{update.date}</span>
