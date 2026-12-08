@@ -1,4 +1,24 @@
 Deploy,Subject,Status,Previous gquery,New gquery,Previous unit,New unit,Explanation
+2026-13,Direct emissions,New,-,direct_emissions_co2_captured_biogenic_total,-,MT,New chart Direct total GHG emissions per category (future)
+2026-13,Direct emissions,New,-,direct_emissions_co2_captured_dac,-,MT,New chart Direct total GHG emissions per category (future)
+2026-13,Direct emissions,New,-,direct_emissions_co2_captured_fossil_energy_nodes,-,MT,New chart Direct total GHG emissions per category (future)
+2026-13,Direct emissions,New,-,direct_emissions_co2_captured_fossil_total,-,MT,New chart Direct total GHG emissions per category (future)
+2026-13,Direct emissions,New,-,direct_emissions_co2_captured_lulucf,-,MT,New chart Direct total GHG emissions per category (future)
+2026-13,Direct emissions,New,-,direct_emissions_co2_captured_molecule_nodes,-,MT,New chart Direct total GHG emissions per category (future)
+2026-13,Direct emissions,New,-,direct_emissions_co2_production_total,-,MT,New chart Direct total GHG emissions per category (future)
+2026-13,Direct emissions,New,-,direct_emissions_co2_captured_biogenic_total_for_direct_emissions_per_category_chart,-,MT,New chart Direct total GHG emissions per category (future)
+2026-13,Direct emissions,New,-,direct_emissions_co2_captured_dac_for_direct_emissions_per_category_chart,-,MT,New chart Direct total GHG emissions per category (future)
+2026-13,Direct emissions,New,-,direct_emissions_co2_captured_fossil_total_for_direct_emissions_per_category_chart,-,MT,New chart Direct total GHG emissions per category (future)
+2026-13,Direct emissions,New,-,direct_emissions_co2_captured_lulucf_for_direct_emissions_per_category_chart,-,MT,New chart Direct total GHG emissions per category (future)
+2026-13,Direct emissions,New,-,direct_emissions_co2_net_total_for_direct_emissions_per_category_chart,-,MT,New chart Direct total GHG emissions per category (future)
+2026-13,Direct emissions,New,-,direct_emissions_co2_production_for_direct_emissions_per_category_chart,-,MT,New chart Direct total GHG emissions per category (future)
+2026-13,Direct emissions,New,-,direct_emissions_other_ghg_total_for_direct_emissions_per_category_chart,-,MT,New chart Direct total GHG emissions per category (future)
+2026-13,Electricity,New,-,energy_curtailment_electricity_losses,-,MJ,Bug fix to include electricity production from solar PV and wind with battery to the Energy flow chart
+2026-13,Electricity,Changed,energy_flexibility_solar_batteries_electricity_losses,-,MJ,MJ,Bug fix to include electricity production from solar PV and wind with battery to the Energy flow chart
+2026-13,Electricity,Changed,energy_flexibility_wind_batteries_electricity_losses,-,MJ,MJ,Bug fix to include electricity production from solar PV and wind with battery to the Energy flow chart
+2026-13,Electricity,Changed,conversion_from_solar_electricity_to_electricity,-,PJ,PJ,Bug fix to include electricity production from solar PV and wind with battery to the Energy flow chart
+2026-13,Electricity,Changed,conversion_from_wind_electricity_to_electricity,-,PJ,PJ,Bug fix to include electricity production from solar PV and wind with battery to the Energy flow chart
+2026-13,Electricity,Changed,conversion_loss_electricity_to_electricity,-,PJ,PJ,Bug fix to include electricity production from solar PV and wind with battery to the Energy flow chart
 2026-12,Air conditioning,New,-,user_sortable_households_space_heater_airconditioning_with_heat_pump_boiler_capacity,-,MW,Heating capacity and number of air conditioning units as heating technology for households
 2026-12,Air conditioning,New,-,user_sortable_households_space_heater_hybrid_airconditioning_combined_network_gas_capacity,-,MW,Heating capacity and number of air conditioning units as heating technology for households
 2026-12,Air conditioning,New,-,number_of_houses_1945_1964_with_space_heater_airconditioning_with_heat_pump_boiler,-,#,Heating capacity and number of air conditioning units as heating technology for households

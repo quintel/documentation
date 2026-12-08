@@ -1,4 +1,6 @@
 Deploy,Subject,Status,Previous inputs,New inputs,Previous unit,New unit,Explanation
+2026-13,External coupling,New,-,external_coupling_industry_chemicals_refineries_refinery_gas_distribution_chemicals_other_share,-,%,New input for the distribution of refinery gas to refineries and chemical industry when coupled to an external model
+2026-13,External coupling,New,-,external_coupling_industry_chemicals_refineries_refinery_gas_distribution_refineries_share,-,%,New input for the distribution of refinery gas to refineries and chemical industry when coupled to an external model
 2026-12,Air conditioning,New,-,households_heater_airconditioning_with_heat_pump_boiler_share,-,%,Share of residences heated by air conditioning heating technologies
 2026-12,Air conditioning,New,-,households_heater_hybrid_airconditioning_combined_network_gas_share,-,%,Share of residences heated by air conditioning heating technologies
 2026-12,Air conditioning,New,-,households_heater_airconditioning_with_heat_pump_boiler_heat_output_capacity,-,kW,Heat output capacity of air conditioning heating technologies

@@ -1,25 +1,11 @@
 ## Stable version release 2027
-On 10 December we will release a new stable version of the Energy Transition Model: `#2027-stable`.
 
-What this means for you:
-- **Downtime on 10 december**: The ETM will be offline from the morning of December 10th.
-- **Retired datasets**: Five outdated datasets will be retired from `#latest` (see the list below). Saved scenarios that use one of these datasets will be moved to `#2027-stable` automatically.
-- **Nothing changes**: for all other scenarios in `#latest` or in the current stable version, `#2025-01`.
+A new stable version of the ETM has been released: `#2027-stable`. A stable version is a frozen copy of the model that is no longer subjected to model changes. Model inputs and results remain stable, which makes it suitable for scenarios that are used for reporting or that must remain reproducible. Switching between model versions can be done on the top left corner when navigating to the <a href="https://energytransitionmodel.com" target="_blank">ETM</a>.
 
-### Retired datasets
-After the release, these datasets will only be available in `#2027-stable`:
+<div style="text-align: center;">
+  <img src="/img/releases/stable_version_2027_stable.png" width="400" />
+</div>
 
-- Netherlands (2015) - `nl`
-- European Union (2011) - `eu`
-- Singapore - `SG_singapore`
-- Oostende - `BEGM35013_oostende`
-- Turnhout - `BEGM13040_turnhout`
-
-_Working on one of these datasets?_ Save your scenario to My Scenarios before 10 December. Scenarios that are not saved to your account will be lost.
-
-### Downtime on December 10th
-The ETM is taken offline in the morning and brought back online as soon as possible. During this time we move the scenarios mentioned above to `#2027-stable`. Taking the model offline makes sure the moved scenarios are exactly the same as the originals.
-
-### More information
-- *What is a stable version and how do I use it?* See <a href="https://docs.energytransitionmodel.com/main/user_manual/model-versions" target="_blank">Model versions</a>.
-- *Want all technical details?* Sign up for the technical newsletter via your [profile settings](https://my.energytransitionmodel.com/identity/profile). It is sent with every model update and includes a changelog of changed inputs and gqueries.
+* **Refresh API token**: when using the API to create or update scenarios on `#2027-stable`, a new personal access token should be created in <a href="https://my.energytransitionmodel.com/identity/tokens" target="_blank">MyETM</a>.
+* **Copying scenarios**: since the state of the model is currently still the same for `#latest` and `#2027-stable`, it is still possible to copy scenarios from `#latest` to `#2027-stable` using <a href="https://docs.energytransitionmodel.com/main/PyETM/introduction" target="_blank">PyETM</a>.
+* More information on the different model versions can be found in the <a href="https://docs.energytransitionmodel.com/main/user_manual/model-versions" target="_blank">documentation</a>.
