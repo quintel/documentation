@@ -1,7 +1,7 @@
 const idParam = {
   name: "id",
   type: "number",
-  description: "the ID of the collection path",
+  description: "the ID of the collection",
 };
 
 export default {
@@ -14,7 +14,7 @@ export default {
     endpoint: "/api/v3/collections/{id}",
     method: "GET",
     path_parameters: [idParam],
-    token: { scopes: ["scenarios:read"] },
+    token: { scopes: ["scenarios:read"], type: "optional" },
   },
   create: {
     endpoint: "/api/v3/collections",
@@ -30,30 +30,21 @@ export default {
         name: "scenario_ids",
         type: "[]number",
         description:
-          "the IDs of the underlying scenarios (Requirement based on <code>interpolation</code>)",
+          "the IDs of the scenarios the collection holds directly. Give at least one <code>scenario_ids</code> or <code>saved_scenario_ids</code>, and at most six in all",
         required: false,
       },
       {
         name: "saved_scenario_ids",
         type: "[]number",
         description:
-          "the IDs of the underlying saved scenarios (Requirement based on <code>interpolation</code>)",
+          "the IDs of the saved scenarios in the collection. Give at least one <code>scenario_ids</code> or <code>saved_scenario_ids</code>, and at most six in all",
         required: false,
       },
       {
-        name: "interpolation", // While this is now possible I'm not sure is recomended as it does not generate a transition path
+        name: "interpolation",
         type: "boolean",
         description:
-          `<strong>true</strong> for a transition path; in which case the following are required:<br>
-          <ul>
-            <li>Exactly one <code>saved_scenario_ids</code></li>
-            <li>At least one <code>scenario_ids</code></li>
-          </ul>
-          <br>
-          <strong>false</strong> for an ordinary collection; in which case the following is required:<br>
-          <ul>
-            <li>At least one <code>scenario_ids</code> or <code>saved_scenario_ids</code></li>
-          </ul>`,
+          "<strong>true</strong> marks the collection as a transition path: it may hold no more than one scenario per end year, and its saved scenarios must all share one area. This endpoint does not interpolate. Defaults to <strong>false</strong>",
         required: false,
       },
       {
@@ -67,7 +58,7 @@ export default {
         name: "end_year",
         type: "number",
         description:
-          "the end year for the collection (optional; auto-filled from saved scenarios for transition paths)",
+          "the collection's own end year (optional; auto-filled from saved scenarios for transition paths). The <code>end_years</code> in a response come from the saved scenarios instead",
         required: false,
       },
     ],
@@ -87,13 +78,13 @@ export default {
         name: "scenario_ids",
         type: "[]number",
         description:
-          "the IDs of the underlying scenarios",
+          "the IDs of the scenarios the collection holds directly, replacing the current ones",
       },
       {
         name: "saved_scenario_ids",
         type: "[]number",
         description:
-          "the IDs of the underlying saved scenarios",
+          "the IDs of the saved scenarios in the collection, replacing the current ones",
       },
       {
         name: "discarded",
@@ -111,7 +102,7 @@ export default {
         name: "end_year",
         type: "number",
         description:
-          "the end year for the collection",
+          "the collection's own end year",
       },
     ],
     token: { scopes: ["scenarios:read", "scenarios:write"] },
