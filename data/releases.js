@@ -1,6 +1,9 @@
 // Release badge data - used by EnvBadge.js and UpcomingFeature.js
 // Maps version tags to production/staging dates for dynamic badge rendering
 const releases = {
+  "2026-13": {
+    production: "2026-12-10",
+  },
   "2026-12": {
     production: "2026-11-12",
   },
@@ -112,24 +115,30 @@ const releases = {
 // Main releases timeline data
 export const mainReleases = [
   {
-    date: "December 10, 2026",
-    title: "2027-stable",
-    file: "2027-stable.md",
-    version: "2027-stable",
-    tag: null,
-  },
-  {
-    date: "December 10, 2026",
+    date: "January 7, 2027",
     title: "Next Release",
     file: "upcoming.md",
     version: "upcoming",
     tag: null,
   },
   {
+    date: "December 10, 2026",
+    title: "2027-stable",
+    file: "2027-stable.md",
+    version: "2027-stable",
+    tag: "2027-stable",
+  },
+  {
+    date: "December 10, 2026",
+    title: "2026-13",
+    file: "2026-13.md",
+    version: "latest",
+    tag: "2026-13",
+  },
+  {
     date: "November 12, 2026",
     title: "2026-12",
     file: "2026-12.md",
-    version: "latest",
     tag: "2026-12",
   },
   {
