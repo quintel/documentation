@@ -282,7 +282,6 @@ export const apiChangelog = [
     date: "Dec 10, 2026",
     title: "API v4",
     file: "2026-13.md",
-    version: "2027-stable",
     tag: "2026-13",
   },
   {
