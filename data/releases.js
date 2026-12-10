@@ -279,6 +279,12 @@ export const mainReleases = [
 // API changelog timeline data
 export const apiChangelog = [
   {
+    date: "Dec 10, 2026",
+    title: "API v4",
+    file: "2026-13.md",
+    tag: "2026-13",
+  },
+  {
     date: "Jun 25, 2026",
     title: "New capacity exports and renamed hourly curve endpoints",
     file: "2026-06.md",
