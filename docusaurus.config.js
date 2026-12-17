@@ -78,10 +78,6 @@ module.exports = {
         theme: {
           customCss: require.resolve("./src/css/custom.css"),
         },
-        googleAnalytics: {
-          trackingID: "UA-112913764-5",
-          anonymizeIP: true,
-        },
       },
     ],
   ],
