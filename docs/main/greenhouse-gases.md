@@ -30,63 +30,63 @@ Below you can find a table with all sliders and corresponding categories and exp
 
 | ETM slider | UNFCCC category | Category name | Explanation |
 | ---- | ----|---- |---- |
-| **Households** | 1.A.4.b | Residential |_Includes the energetic other greenhouse gas emissions of households._|
-| **Buildings** | 1.A.4.a | Commercial/Institutional | _Includes the energetic other greenhouse gas emissions of commercial or institutional buildings._|
+| **Households** | 1.A.4.b | Residential | _Includes all energetic other greenhouse gas emissions in this category, such as from heating households._ |
+| **Buildings** | 1.A.4.a | Commercial/Institutional | _Includes all energetic other greenhouse gas emissions in this category, such as from heating commercial and institutional buildings._ |
 
 
 ### Transport
 
 | ETM slider | UNFCCC category | Category name | Explanation |
 | ---- | ----|---- |---- |
-| **National transport**| 1.A.3 excl. 1.A.3.e | Transport (excl. Other Transportation) | _Includes all energetic other greenhouse gas emissions of the national transport sector. Other transportation (1.A.3.e) is part of the Other slide._ |
-| **International aviation** | 1.D.1.a | International Aviation (Aviation Bunkers) | _Includes all energetic other greenhouse gas emissions in this category. Only takes effect once the share of international aviation included in the scenario has been set in the [International transport](https://energytransitionmodel.com/scenario/demand/transport_international_transport/international-transport) section; the same share is applied to these emissions._ |
-| **International navigation** | 1.D.1.b | International Navigation (Marine Bunkers) | _Includes all energetic other greenhouse gas emissions in this category. Only takes effect once the share of international navigation included in the scenario has been set in the [International transport](https://energytransitionmodel.com/scenario/demand/transport_international_transport/international-transport) section; the same share is applied to these emissions._ |
+| **National transport**| 1.A.3 excl. 1.A.3.e | Transport (excl. Other Transportation) | _Includes all energetic other greenhouse gas emissions in this category, such as exhaust gases from road transport, domestic aviation, railways and domestic navigation. Other transportation (1.A.3.e) is on the Other slide._ |
+| **International aviation** | 1.D.1.a | International Aviation (Aviation Bunkers) | _Includes all energetic other greenhouse gas emissions in this category._ |
+| **International navigation** | 1.D.1.b | International Navigation (Marine Bunkers) | _Includes all energetic other greenhouse gas emissions in this category._ |
 
 
 ### Industry
 
 | ETM slider | UNFCCC category | Category name | Description |
 | ---- | ----|---- |---- |
-| **Chemicals**| 2.B excl. 2.B.1, 2.B.2, 2.B.8.a and 2.B.10.a | Chemical Industry (excl. Ammonia, Nitric Acid, Methanol and Hydrogen Production) | _Includes all non-energetic CO<sub>2</sub> and other greenhouse gas emissions in this category. Ammonia and nitric acid production are part of the Fertilizers slider; methanol and hydrogen production are part of the Energy slide. All other chemical processes, such as the production of petrochemicals, carbon black, carbide, titanium dioxide, soda ash and fluorochemicals._|
-| **Fertilizers** | 2.B.1 <br/> 2.B.2 | Ammonia Production <br/> Nitric Acid Production | _Includes all non-energetic other greenhouse gas emissions in these categories, especially nitrous oxide from the production of nitric acid._ |
-| **Steel** | 2.C.1 | Iron and Steel Production | _Includes all non-energetic CO<sub>2</sub> and other greenhouse gas emissions in this category. For example CO<sub>2</sub> from the use of limestone._ |
-| **Aluminium** | 2.C.3 | Aluminium Production | _Includes all non-energetic CO<sub>2</sub> and other greenhouse gas emissions in this category. CO<sub>2</sub> mainly from the consumption of carbon anodes, and perfluorocarbons (PFCs)._ |
-| **Other metals** | 2.C excl. 2.C.1 and 2.C.3 | Metal Industry (excl. Iron and Steel, Aluminium Production) | _Includes all non-energetic CO<sub>2</sub> and other greenhouse gas emissions in this category. The production of metals other than steel and aluminium._ |
+| **Chemicals**| 2.B excl. 2.B.1, 2.B.2, 2.B.8.a and 2.B.10.a | Chemical Industry (excl. Ammonia, Nitric Acid, Methanol and Hydrogen Production) | _Includes all non-energetic CO<sub>2</sub> and other greenhouse gas emissions in this category, such as from the production of caprolactam, petrochemicals and fluorochemicals. 2.B.1 and 2.B.2 are on the Fertilizers slider, 2.B.8.a and 2.B.10.a on the Energy slide._ |
+| **Fertilizers** | 2.B.1 <br/> 2.B.2 | Ammonia Production <br/> Nitric Acid Production | _Includes all non-energetic other greenhouse gas emissions in these categories, such as nitrous oxide from nitric acid production._ |
+| **Steel** | 2.C.1 | Iron and Steel Production | _Includes all non-energetic CO<sub>2</sub> and other greenhouse gas emissions in this category, such as CO<sub>2</sub> from the use of limestone._ |
+| **Aluminium** | 2.C.3 | Aluminium Production | _Includes all non-energetic CO<sub>2</sub> and other greenhouse gas emissions in this category, such as CO<sub>2</sub> from the consumption of carbon anodes and perfluorocarbons (PFCs)._ |
+| **Other metals** | 2.C excl. 2.C.1 and 2.C.3 | Metal Industry (excl. Iron and Steel Production, Aluminium Production) | _Includes all non-energetic CO<sub>2</sub> and other greenhouse gas emissions in this category, such as from the production of ferroalloys, magnesium, lead and zinc._ |
 | **Food** | 2.H.2 | Food and Beverages Industry | _Includes all non-energetic CO<sub>2</sub> and other greenhouse gas emissions in this category._ |
-| **Paper** | 2.H.1 | Pulp and Paper Industry | _Includes all non-energetic CO<sub>2</sub> and other greenhouse gas emissions in this category._ |
-| **Other industry**| 2.A, 2.D-G | Other Industrial Processes and Product Use | _Includes all non-energetic CO<sub>2</sub> and other greenhouse gas emissions in these categories. The mineral industry (cement, lime and glass production), non-energy products from fuels and solvent use, the electronics industry, products used as substitutes for ozone depleting substances (ODS) and all other product manufacture and use._ |
-| **Refineries** | 1.A.1.b <br/> 1.B.2.a.iv | Petroleum Refining <br/> Refining/Storage | _Includes all energetic other greenhouse gas emissions in 1.A.1.b and all non-energetic other greenhouse gas emissions in 1.B.2.a.iv._ |
-| **Industry**| 1.A.2 | Manufacturing Industries and Construction | _Includes all energetic greenhouse gas emissions in this category, except CO<sub>2</sub>. All industrial processes including the production of iron, steel, chemicals, metals, paper and food._ |
+| **Paper** | 2.H.1 | Pulp and Paper | _Includes all non-energetic CO<sub>2</sub> and other greenhouse gas emissions in this category._ |
+| **Other industry**| 2 excl. 2.B, 2.C and 2.H | Industrial Processes and Product Use | _Includes all non-energetic CO<sub>2</sub> and other greenhouse gas emissions in this category, such as from cement, lime and glass production, electronics and substitutes for ozone depleting substances (ODS)._ |
+| **Refineries** | 1.A.1.b <br/> 1.B.2.a.iv | Petroleum Refining <br/> Refining/Storage | _Includes all energetic other greenhouse gas emissions in 1.A.1.b and all non-energetic other greenhouse gas emissions in 1.B.2.a.iv, such as from fuel combustion and storage in refineries._ |
+| **Industry**| 1.A.2 | Manufacturing Industries and Construction | _Includes all energetic other greenhouse gas emissions in this category, such as from the production of iron, steel, chemicals, metals, paper and food._ |
 
 ### Agriculture
 
 | ETM slider | UNFCCC category | Category name | Description |
 | ---- | ----|---- |---- |
-| **Agriculture**| 1.A.4.c <br/> 3 | Agriculture/Forestry/Fishing <br/> Agriculture | _Includes all energetic greenhouse gas emissions in 1.A.4.c, except CO<sub>2</sub>, and all non-energetic CO<sub>2</sub> and other greenhouse gas emissions in 3. Emissions as a result of energy use (lighting, heating, transport, machinery, etc.) in agriculture, forestry and fishing, and from non-energetic processes such as enteric fermentation, manure management, soil cultivation, liming and fertilizer application._ |
+| **Agriculture**| 1.A.4.c <br/> 3 | Agriculture/Forestry/Fishing <br/> Agriculture | _Includes all energetic other greenhouse gas emissions in 1.A.4.c and all non-energetic CO<sub>2</sub> and other greenhouse gas emissions in 3, such as from machinery, enteric fermentation, manure and soil cultivation._ |
 
 ### Other
 
 | ETM slider | UNFCCC category | Category name | Description |
 | ---- | ----|---- |---- |
-| **Other transportation** | 1.A.3.e | Other Transportation | _Includes all energetic other greenhouse gas emissions in this category. For example pipeline transport._ |
-| **Other** | 1.A.5 | Other | _Includes all energetic other greenhouse gas emissions in this category. For example military use._ |
-| **Indirect emissions**| ind_CO2 | Indirect CO<sub>2</sub> | _Indirect CO<sub>2</sub> emissions are a product of the atmospheric oxidation of CH4, CO and NMVOC (Non-Methane Volatile organic compounds) which are mainly released in industrial processes but also in agriculture, households and a wide range of other sectors._ |
+| **Other transportation** | 1.A.3.e | Other Transportation | _Includes all energetic other greenhouse gas emissions in this category, such as pipeline transport._ |
+| **Other** | 1.A.5 | Other | _Includes all energetic other greenhouse gas emissions in this category, such as military use._ |
+| **Indirect emissions**| ind_CO2 | Indirect CO<sub>2</sub> | _Includes all indirect CO<sub>2</sub> emissions, such as from the atmospheric oxidation of CH<sub>4</sub>, CO and NMVOC (Non-Methane Volatile Organic Compounds)._ |
 
 ### Energy
 
 | ETM slider | UNFCCC category | Category name | Description |
 | ---- | ----|---- |---- |
-| **CCUS** | 1.C | CO<sub>2</sub> Transport and Storage | _Includes all non-energetic CO<sub>2</sub> emissions in this category. CO<sub>2</sub> that leaks during the transport and storage of captured CO<sub>2</sub>._ |
-| **Fugitive emissions**| 1.B excl. 1.B.2.a.iv | Fugitive Emissions from Fuels (excl. Refining/Storage) | _Includes all non-energetic CO<sub>2</sub> and other greenhouse gas emissions in this category. Leaks or other irregular releases of emissions from fuels such as oil and gas._ |
+| **CCUS** | 1.C | CO<sub>2</sub> Transport and Storage | _Includes all non-energetic CO<sub>2</sub> emissions in this category, such as leaks during the transport and storage of captured CO<sub>2</sub>._ |
+| **Fugitive emissions**| 1.B excl. 1.B.2.a.iv | Fugitive Emissions from Fuels (excl. Refining/Storage) | _Includes all non-energetic CO<sub>2</sub> and other greenhouse gas emissions in this category, such as leaks from oil and gas._ |
 | **Electricity and heat production** | 1.A.1.a | Public Electricity and Heat Production | _Includes all energetic other greenhouse gas emissions in this category._ |
-| **Fuels production** | 1.A.1.c | Manufacture of Solid Fuels and Other Energy Industries | _Includes all energetic other greenhouse gas emissions in this category. For example the production of coke and solid fuels._ |
+| **Fuels production** | 1.A.1.c | Manufacture of Solid Fuels and Other Energy Industries | _Includes all energetic other greenhouse gas emissions in this category, such as from the production of coke and solid fuels._ |
 | **Hydrogen production** | 2.B.10.a | Hydrogen Production | _Includes all non-energetic other greenhouse gas emissions in this category._ |
 | **Methanol production** | 2.B.8.a | Methanol | _Includes all non-energetic other greenhouse gas emissions in this category._ |
 
 ### Waste
 | ETM slider | UNFCCC category | Category name | Description |
 | ---- | ----|---- |---- |
-| **Waste**| 5 | Waste | _Includes all non-energetic CO<sub>2</sub> and other greenhouse gas emissions in this category. This comprises all types of waste management including waste incineration and sewage._ |
+| **Waste**| 5 | Waste | _Includes all non-energetic CO<sub>2</sub> and other greenhouse gas emissions in this category, such as from waste incineration and sewage._ |
 
 ### LULUCF
 | ETM slider | UNFCCC category | Category name | Description |
