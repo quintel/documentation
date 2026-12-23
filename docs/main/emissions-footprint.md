@@ -14,10 +14,10 @@ This page shortly explains what falls under the different categories in every gr
 
 | Category | Description |
 | ---- | ----|
-|**Indirect & Delayed emissions**|_**Indirect emissions** are CO<sub>2</sub> emissions caused by the atmospheric oxidation of methane (CH<sub>4</sub>), carbon monoxide (CO) and Non-Methane Volatile Organic Compounds (NMVOC). These substances are often released during non-energetic processes such as the storage of manure, chemical processes or use of solvents. Due to the large number of causes, indirect emissions can originate in any sector (agriculture, industry, the built environment or other sectors). These emissions can be adjusted in the [Greenhouse gas section](https://energytransitionmodel.com/scenario/emissions/other_emissions/indirect-emissions). **Delayed emissions** are captured CO<sub>2</sub> emissions that has been emitted at a later point in time. These emissions can be adjusted in the [CCUS section](https://energytransitionmodel.com/scenario/emissions/ccus/utilisation-and-storage-of-co2)._|
+|**Delayed emissions**|_**Delayed emissions** are captured CO<sub>2</sub> emissions that has been emitted at a later point in time. These emissions can be adjusted in the [CCUS section](https://energytransitionmodel.com/scenario/emissions/ccus/utilisation-and-storage-of-co2)._|
 |**Built environment**|_All emissions from the built environment shown in the separate built environment graph._|
 |**Transport & Mobility**|_All emissions from transport & mobility shown in the separate transport & mobility graph._|
-|**Industry & Energy**|_All emissions from industry & energy production shown in the separate industry & energy graph._|
+|**Industry, Energy, Waste & Other**|_All emissions from industry, energy, waste & other shown in separate graphs._|
 |**Agriculture**|_All emissions from agriculture shown in the separate agriculture graph._|
 
 ## Built environment
@@ -30,17 +30,17 @@ This page shortly explains what falls under the different categories in every gr
 |**Hot water**|_Energetic CO<sub>2</sub> emissions from hot water use._|
 |**Heating & cooling**|_Energetic CO<sub>2</sub> emissions from heating and cooling._|
 
-## Industry & Energy
+## Industry, Energy, Waste & Other
 
 | Category | Description |
 | ---- | ----|
 |**Other industry**|_All emissions (CO<sub>2</sub> and other greenhouse gases, energetic and non-energetic) from other industrial sectors._|
-|**Paper industry**|_All emissions (CO<sub>2</sub> and other greenhouse gases, energetic and non-energetic) from the paper industry._|
-|**Food industry**|_All emissions (CO<sub>2</sub> and other greenhouse gases, energetic and non-energetic) from the food industry._|
-|**Metal industry**|_All emissions (CO<sub>2</sub> and other greenhouse gases, energetic and non-energetic) from the metal industry._|
+|**Food & Paper**|_All emissions (CO<sub>2</sub> and other greenhouse gases, energetic and non-energetic) from the food industry and from the paper industry._|
+|**Metals**|_All emissions (CO<sub>2</sub> and other greenhouse gases, energetic and non-energetic) from the metal industry._|
 |**Energy sector**|_All emissions (CO<sub>2</sub> and other greenhouse gases, energetic and non-energetic) from the energy sector, such as the sector's own use of electricity. **Note: CO<sub>2</sub> emissions from energy production are assigned to the sectors in which this energy is used.**_|
-|**Waste management**|_Non-energetic CO<sub>2</sub> & other GHG emissions from waste management._|
-|**Chemical industry**|_All emissions (CO<sub>2</sub> and other greenhouse gases, energetic and non-energetic) from the chemical industry._|
+|**Waste**|_Non-energetic CO<sub>2</sub> & other GHG emissions from waste management._|
+|**Chemicals**|_All emissions (CO<sub>2</sub> and other greenhouse gases, energetic and non-energetic) from the chemical industry._|
+|**Other sector**|_All emissions (CO<sub>2</sub> and other greenhouse gases, energetic and non-energetic) from the other sector. This sector includes the indirect emissions._|
 
 ## Transport & Mobility
 
@@ -56,9 +56,7 @@ This page shortly explains what falls under the different categories in every gr
 
 | Category | Description |
 | ---- | ----|
-|**Soil cultivation**|_Non-energetic CO<sub>2</sub> & other greenhouse gas emissions from soil cultivation._|
-|**Fermentation**|_Non-energetic other greenhouse gas emissions from (enteric) fermentation._|
-|**Manure**|_Non-energetic CO<sub>2</sub> & other greenhouse gas emissions from manure from livestock._|
+|**Manure, fermentation & soil**|_Non-energetic CO<sub>2</sub> & other greenhouse gas emissions from manure from livestock, from fermentation and from soil cultivation._|
 |**Energy use**|_Energetic CO<sub>2</sub> & other greenhouse gas emissions from energy use in agriculture, such as heating and machinery._|
 
 _Checkout: [Greenhouse gases](greenhouse-gases) for more information._
