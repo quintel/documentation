@@ -6,7 +6,7 @@ This article contains background information for the following overview chart:
 ![](/img/docs/greenhouse-gas-footprint.png)
 
 In the Results & Data > Visuals > [Greenhouse gas footprint](https://energytransitionmodel.com/scenario/data/data_visuals/greenhouse-gas-footprint) section you can find and download a summary of all greenhouse gas emissions.
-The summary is based on the energetic CO<sub>2</sub> emissions calculated by the ETM based on energy demand and supply, as well as the energetic other greenhouse gases, non-energetic CO<sub>2</sub> and non-energetic other greenhouse gases determined in the Emissions > [Greenhouse gases](https://energytransitionmodel.com/scenario/emissions/other_emissions/overview) section in the ETM.
+The summary is based on the energetic CO<sub>2</sub> emissions calculated by the ETM based on energy demand and supply, as well as the energetic other greenhouse gases, non-energetic CO<sub>2</sub> and non-energetic other greenhouse gases determined in the Emissions > [Greenhouse gases](https://energytransitionmodel.com/scenario/emissions/other_emissions/overview) section in the ETM. Emissions from LULUCF (Land Use, Land-Use Change and Forestry) are not included in the summary.
 
 This page shortly explains what falls under the different categories in every graph.
 
