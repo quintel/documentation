@@ -24,7 +24,7 @@ This page shortly explains what falls under the different categories in every gr
 
 | Category | Description |
 | ---- | ----|
-|**Other emissions**|_Energetic emissions of other greenhouse gases (non-CO<sub>2</sub>) in households and buildings, as well as energetic CO<sub>2</sub> emissions from the ETM's [Other](https://energytransitionmodel.com/scenario/demand/other/development-of-demand) sector._|
+|**Other emissions**|_Energetic emissions of other greenhouse gases (non-CO<sub>2</sub>) in households and buildings._|
 |**Appliances & lighting**|_Energetic CO<sub>2</sub> emissions from lightning and appliances._|
 |**Cooking**|_Energetic CO<sub>2</sub> emissions from cooking._|
 |**Hot water**|_Energetic CO<sub>2</sub> emissions from hot water use._|
@@ -34,13 +34,13 @@ This page shortly explains what falls under the different categories in every gr
 
 | Category | Description |
 | ---- | ----|
-|**Other industry**|_All emissions (CO<sub>2</sub> and other greenhouse gases, energetic and non-energetic) from other industrial sectors._|
-|**Food & Paper**|_All emissions (CO<sub>2</sub> and other greenhouse gases, energetic and non-energetic) from the food industry and from the paper industry._|
-|**Metals**|_All emissions (CO<sub>2</sub> and other greenhouse gases, energetic and non-energetic) from the metal industry._|
+|**Other industry**|_All emissions (CO<sub>2</sub> and other greenhouse gases, energetic and non-energetic) from other industrial sectors. Also includes the energetic other greenhouse gas emissions of all industrial sectors, as these are set with one slider for the whole industry (1.A.2)._|
+|**Food & Paper**|_Energetic CO<sub>2</sub> emissions and non-energetic CO<sub>2</sub> and other greenhouse gas emissions from the food industry and from the paper industry. Energetic other greenhouse gas emissions are included in Other industry._|
+|**Metals**|_Energetic CO<sub>2</sub> emissions and non-energetic CO<sub>2</sub> and other greenhouse gas emissions from the metal industry. Energetic other greenhouse gas emissions are included in Other industry._|
 |**Energy sector**|_All emissions (CO<sub>2</sub> and other greenhouse gases, energetic and non-energetic) from the energy sector, such as the sector's own use of electricity. **Note: CO<sub>2</sub> emissions from energy production are assigned to the sectors in which this energy is used.**_|
 |**Waste**|_Non-energetic CO<sub>2</sub> & other GHG emissions from waste management._|
-|**Chemicals**|_All emissions (CO<sub>2</sub> and other greenhouse gases, energetic and non-energetic) from the chemical industry._|
-|**Other sector**|_All emissions (CO<sub>2</sub> and other greenhouse gases, energetic and non-energetic) from the other sector. This sector includes the indirect emissions._|
+|**Chemicals**|_All emissions (CO<sub>2</sub> and other greenhouse gases, energetic and non-energetic) from the chemical industry, as well as the energetic and non-energetic other greenhouse gas emissions from refineries._|
+|**Other sector**|_All emissions (CO<sub>2</sub> and other greenhouse gases, energetic and non-energetic) from the ETM's [Other](https://energytransitionmodel.com/scenario/demand/other/development-of-demand) sector. This sector includes the indirect emissions._|
 
 ## Transport & Mobility
 
