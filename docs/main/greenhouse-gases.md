@@ -56,7 +56,7 @@ Below you can find a table with all sliders and corresponding categories and exp
 | **Paper** | 2.H.1 | Pulp and Paper | _Includes all non-energetic CO<sub>2</sub> and other greenhouse gas emissions in this category._ |
 | **Other industry**| 2 excl. 2.B, 2.C and 2.H | Industrial Processes and Product Use | _Includes all non-energetic CO<sub>2</sub> and other greenhouse gas emissions in this category, such as from cement, lime and glass production, electronics and substitutes for ozone depleting substances (ODS)._ |
 | **Refineries** | 1.A.1.b <br/> 1.B.2.a.iv | Petroleum Refining <br/> Refining/Storage | _Includes all energetic other greenhouse gas emissions in 1.A.1.b and all non-energetic other greenhouse gas emissions in 1.B.2.a.iv, such as from fuel combustion and storage in refineries._ |
-| **Industry**| 1.A.2 | Manufacturing Industries and Construction | _Includes all energetic other greenhouse gas emissions in this category, such as from the production of iron, steel, chemicals, metals, paper and food._ |
+| **Industry (non-specified)** | 1.A.2 | Manufacturing Industries and Construction | _Includes all energetic other greenhouse gas emissions in this category, such as from the production of iron, steel, chemicals, metals, paper and food._ |
 
 ### Agriculture
 
@@ -76,7 +76,7 @@ Below you can find a table with all sliders and corresponding categories and exp
 
 | ETM slider | UNFCCC category | Category name | Description |
 | ---- | ----|---- |---- |
-| **CCUS** | 1.C | CO<sub>2</sub> Transport and Storage | _Includes all non-energetic CO<sub>2</sub> emissions in this category, such as leaks during the transport and storage of captured CO<sub>2</sub>._ |
+| **Fugitive emissions from CCUS** | 1.C | CO<sub>2</sub> Transport and Storage | _Includes all non-energetic CO<sub>2</sub> emissions in this category, such as leaks during the transport and storage of captured CO<sub>2</sub>._ |
 | **Fugitive emissions**| 1.B excl. 1.B.2.a.iv | Fugitive Emissions from Fuels (excl. Refining/Storage) | _Includes all non-energetic CO<sub>2</sub> and other greenhouse gas emissions in this category, such as leaks from oil and gas._ |
 | **Electricity and heat production** | 1.A.1.a | Public Electricity and Heat Production | _Includes all energetic other greenhouse gas emissions in this category._ |
 | **Fuels production** | 1.A.1.c | Manufacture of Solid Fuels and Other Energy Industries | _Includes all energetic other greenhouse gas emissions in this category, such as from the production of coke and solid fuels._ |
