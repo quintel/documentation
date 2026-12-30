@@ -291,8 +291,7 @@ See also the [saved scenario access](/main/user_manual/managing-scenarios/scenar
 Each user object in the `saved_scenario_users` array has the following structure:
 
 **For adding users (POST):**
-* `user_email` - the email address of the user (required if `user_id` not provided)
-* `user_id` - the numeric ID of an existing ETM user (required if `user_email` not provided)
+* `user_email` - the email address of the user (required)
 * `role` - the user's role: `"scenario_owner"`, `"scenario_collaborator"`, or `"scenario_viewer"` (required)
 
 **For updating users (PUT):**
@@ -307,7 +306,7 @@ Each user object in the `saved_scenario_users` array has the following structure
 * `user_email` - the email address of the user (optional, for identification)
 
 :::info Identifying users
-When adding users, you must provide either `user_email` OR `user_id`, but not both. When updating or removing users, you can identify them by `id`, `user_id`, or `user_email` - at least one must be provided.
+When adding users, identify them by `user_email`. A request that contains a `user_id` is refused as a whole. When updating or removing users, you can identify them by `id`, `user_id`, or `user_email` - at least one must be provided.
 :::
 
 ### Listing users on a saved scenario
@@ -498,7 +497,7 @@ When a bulk operation returns partial success, the successful changes **are pers
 
 The API validates user objects according to these rules:
 
-* **User identification**: When adding users, you must provide either `user_email` OR `user_id`, but not both
+* **User identification**: When adding users, you must provide `user_email`; `user_id` is not accepted
 * **Email format**: If providing `user_email`, it must be a valid email address format
 * **Role values**: The `role` must be one of: `"scenario_viewer"`, `"scenario_collaborator"`, or `"scenario_owner"`
 * **Last owner protection**: Every saved scenario must have at least one owner - you cannot remove or demote the last owner
@@ -512,8 +511,7 @@ When validation fails, you'll receive a `422 Unprocessable Entity` response with
 * `role_id` - Invalid role specified (must be scenario_viewer, scenario_collaborator, or scenario_owner)
 * `not_found` - User not found when updating or removing
 * `ownership` - Cannot remove or change the last owner
-* `user_email` - Invalid email format or missing when user_id not provided
-* `user_id` - Missing when user_email not provided
+* `user_email` - Invalid or missing email address
 
 ## Update the underlying scenario
 
