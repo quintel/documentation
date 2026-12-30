@@ -27,7 +27,7 @@ Percentage difference in energetic CO<sub>2</sub> emissions due to final energy 
 This percentage shows the change in CO<sub>2</sub> emission between the starting year and final year of your scenario. The scope and chart are similar to CO<sub>2</sub> emission relative to 1990.
 
 ### Total greenhouse gas emissions relative to start year
-This percentage shows the change in total greenhouse gas emission between the starting year and final year of your scenario. The accompanying chart distinguishes between energetic CO<sub>2</sub>, non-energetic CO<sub>2</sub>, energetic other greenhouse gases, non-energetic other greenhouse gases and indirect and delayed CO<sub>2</sub> emissions.
+This percentage shows the change in total greenhouse gas emission between the starting year and final year of your scenario. The accompanying chart distinguishes between energetic CO<sub>2</sub>, non-energetic CO<sub>2</sub>, energetic other greenhouse gases, non-energetic other greenhouse gases and delayed CO<sub>2</sub> emissions.
 
 _Checkout: the [Emissions](co2-main-principles) infopage for more information on definitions and calculations._
 
